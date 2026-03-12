@@ -1,0 +1,25 @@
+V 0.39  (Optimisation update xd)
+
+**Whats New??? :warning::warning::warning: **
+New Splash Texts
+The game now supports all types of screens
+Pause menu now pauses more than one sound, like jumpscares and more...
+
+***Cart :race_car: ***
+New level 12 called "Underground"
+New level 13 called "The Lab"
+Added coins to levels that didnt have them
+Changed the end menu to show how much xp you get upon completing the level
+
+***Type :desktop: ***
+Added Pause Menu
+
+***Backrooms :identification_card: ***
+New backrooms level "Abandoned Office"
+Added Pause Menu
+
+***Changes :twisted_rightwards_arrows: ***
+Some changes were made to the intro and special thanks
+
+**Future :duck:**
+NEW BIG UPDATE + THE BIG VOTING WINNER!!!

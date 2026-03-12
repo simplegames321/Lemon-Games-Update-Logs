@@ -1,0 +1,5 @@
+V 0.31.1 fix update
+Bug Fixes :warning: :beetle: 
+There are no more white lines rendering issue
+Future :duck: 
+level 9 and new settings!

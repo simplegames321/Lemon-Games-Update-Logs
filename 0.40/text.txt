@@ -1,0 +1,54 @@
+V 0.40 NEW MASSIVE GAME CHANGING UPDATE
+
+**Whats New??? :warning::warning::warning: **
+New button which deletes all data from the game
+NEW VINYL WITH ONLY ONE SONG RIGHT NOW
+
+***Cart :race_car: ***
+New Cart Lands level 0 "Training Grounds" :bow_and_arrow: 
+New Cart Lands level 14 "Geared World" :gear: 
+New Cart Lands level 15 "Lightning" :zap: 
+New Cart Lands level 16 "???" :detective: 
+New Cart Lands level 17 "Hidden" :ghost: 
+New Cart Lands level 18 "Cannons" :8ball: 
+New Dark Skins wooo
+Water got remade... AGAIN
+Lightning got fixed a little bit for every cart levels, big objects shadows are laggy, why?
+Changed level 11
+It now remembers which cosmetic you wore and autoequips the Upgrades
+New formating type for levels (Run-Level1 -> Cart-B1L1) To show book and not exceed discord limit for presence
+Bomb Hat got finnaly Fixed..
+level 3 is now water dependant
+now even if you have shield you still get killed if your out of the map
+fixed the ui
+you dont have to choose the upgrades for now..
+
+***Type :desktop: ***
+
+
+***Backrooms :identification_card: ***
+ADDED MULTIPLAYER TO BACKROOMS!!!
+IT TOOK FOREVER TO CODE EVERYTHING IN!! ALSO ADDED VOICE CHAT OMG
+NEW LEVEL 5 : NEON EXPRESS! !!!!!
+NEW LEVEL 6 : CLAUSTROPHOBIA!!!!!
+NEW LEVEL 7 : THE MATRIX !!!!
+NEW LEVEL 8 : HOLLOWED SPIRES !!!
+PLAYER HAS A MODEL NOW!
+Added a radio that emmits some freaky noises?! level 0. i wonder what happened there 
+Changed level 3 (188) so that there is power, but when the elevator is on, then the lights turn red
+Fixed the locking system
+
+***Other :twisted_rightwards_arrows: ***
+Added camera animation on the start of menu
+Added a quallity toggle
+Added new splash texts
+Added descriptions for each setting
+Changed the second camera location on menu
+Changed the intro
+Deleted the book opening animation. Its bad.
+Changed the intro a little bit
+Fixed Loading Vs Play
+Unity upgrade 2021.3.15f1 -> 2021.3.30f1
+
+**Future :duck:**
+some small updates like new cart levels, qol changes ig

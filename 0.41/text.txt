@@ -1,0 +1,18 @@
+V 0.41
+
+**Whats New??? :warning::warning::warning: **
+
+***Cart :race_car: ***
+new level 19 - "INVASION"
+new boss material
+new dark shop & dark skin
+***Type :desktop: ***
+type terrain got deleted.
+***Backrooms :identification_card: ***
+fixed level 8 spawning
+fixed the mic button showing in other minigames
+added a text with what server you in
+***Other :twisted_rightwards_arrows: ***
+
+**Future :duck:**
+Backrooms Level 0 Rework + Type Rework

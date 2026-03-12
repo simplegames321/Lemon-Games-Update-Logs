@@ -1,0 +1,16 @@
+V 0.31
+Whats New??? :warning: 
+Level 8 with the name "Teleport"
+Added a new super power with the teleporting
+
+What Changed??? :warning: 
+
+Bug Fixes :warning: :beetle: 
+There arent any bug fixes in this update
+
+Known Bugs :lady_beetle: 
+Having low fps can get you to bypass Slowing time effect
+You can get bugged at the start of the second platform of level8
+
+Future :duck:
+new settings for graphics and level 9 maybe?

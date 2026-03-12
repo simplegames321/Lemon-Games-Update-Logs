@@ -1,0 +1,16 @@
+V 0.27
+Whats New??? :warning: 
+Added **level 5** to Cart Lands Wich name is Frost.
+It adds an unique type of experience!
+Drivable Boats!
+You can jump on them and go right or left! Be sure to not hit the mines tho! :sailboat: 
+There is a new color palete :bucket: 
+And The level will be reworked in the v 0.27.5 with fixing the bug with the jetpack.
+Made the Backrooms Level 0 BIGGER!!! 
+
+BUG FIXES :warning: :beetle: 
+Fixed the bug where the battery wont work on the backrooms game
+Fixed the bug where the AI will be stuck on some chunks
+
+FUTURE :skunk: 
+Will proceed to add decoration to the level 5 and 4 cause there is a less of them

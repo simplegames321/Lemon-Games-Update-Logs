@@ -1,0 +1,19 @@
+V 0.43.1 
+
+***Cart :race_car: ***
+
+Added the new chapter selection menu
+Fixed some stuck places in level 13
+
+***Type :desktop: ***
+
+***Backrooms :identification_card: ***
+
+Fixed bug with Manilla #1 
+
+***Other :twisted_rightwards_arrows: ***
+
+Intro doesnt work with no wifi now.
+
+**Future :duck:**
+Type remake!

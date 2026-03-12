@@ -1,0 +1,17 @@
+V 0.50.1 
+
+***Cart :race_car: ***
+
+***Type :desktop: ***
+
+***Backrooms :identification_card: ***
+Level 3 is easier : 1p 10 -> 8, 2p 15 -> 10, 3p 20 -> 14, 4p 25 -> 18, 5p+ 30 -> 20.
+Fixed level skipping???
+Fixed Death Moth AI??
+Level 4 now kills
+Changed level 4 rain
+Fixed level 13 part 2 -> 3 transition camera setting off too soon
+***Other :twisted_rightwards_arrows: ***
+
+**Future :eyes:**
+Lemon Games : QOL Update

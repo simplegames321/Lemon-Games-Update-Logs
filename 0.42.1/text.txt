@@ -1,0 +1,25 @@
+V 0.42.1
+
+**Whats New??? :warning::warning::warning: **
+***Cart :race_car: ***
+
+***Type :desktop: ***
+
+***Backrooms :identification_card: ***
+added a new secret thing :))
+added the mushrooms,a cool tower and 2 slides to the testing island
+changed the name of the testing zone to testing island
+testing island is open for every tester
+level 0 fixed decal 26 trigger having mesh renderer
+level 0 fixed lightning issues
+fixed bug with colider on suitcase
+fixed bug with gate not opening
+fixed bug with moving that closes the ui
+fixed bug with the new secret thing :)
+fixed bug with creating rooms and changing servers
+***Other :twisted_rightwards_arrows: ***
+changed the shadow cascade so that the transition between shadow quallity wont be noticed
+OG background was a little bit changed to fix overlapping issue
+added a exit button to the multiplayer
+**Future :duck:**
+level 1 remake

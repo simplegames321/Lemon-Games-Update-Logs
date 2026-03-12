@@ -1,0 +1,46 @@
+V 0.49
+
+***Cart :race_car: ***
+NEW UPGRADE SYSTEM TO INFINITE!, which includes new unseen powers ;)
+if highscore = todaybest, then high score will be the only one shown
+Highscore and todaybest does not interfere with gameplay anymore
+Added "Near me" in the leaderboard, which will be buggy untill 10 players have played the infinite gamemode
+Your score in the leaderboard is highlighted with cyan now 
+Leveling system now shows the true level
+Fixed remaining visual bugs with cart lands leveling system
+INFINITE NOW HAS A SOUNDTRACK!! (only 1 song)
+level 9 got a expansion and additions :)
+each time you level up you get a upgrade token now
+made level 4 easier
+made level 21 power restock faster
+fixed level 21 power going over the limit
+level 10 triggers are invisible now
+Infinite is unlocked after level 5
+level 3 hitboxes got changed a little to make it easier
+added a game over screen to infinite
+***Type :desktop: ***
+
+***Backrooms :identification_card: ***
+LEVEL 6 REMAKE!
+ADDED SOUNDS!! (WALKING,RUNNING,CROUCHING,FALLING,LANDING,ZOOMING,IDLE,TAKING BREATHS WHILE RUNNING)
+cannot report yourself anymore
+you can now mute other players
+if you are the master client you can kick players now
+mute,deafen, kick and report all have icons now
+added a animator to the gate at level 2
+fixed level 2 bug
+added a timer to level 2
+now u can die in level 2
+level 4 frowner is now fixed
+level 5 is now fixed
+***Other :twisted_rightwards_arrows: ***
+Backrooms and type are unlocked
+added a reset button to settings
+the visual bug with the quest system was fixed
+you can change your name for free then for +10 and so on
+made some changes so that there can be 2 versions online at the same time, snapshot and release
+now the name updates with the playfab, so you cannot have bad names, or they will be changed :)
+original settings -> default settings
+added a retry and quit button to intro
+**Future :eyes:**
+the biggest update ever?!

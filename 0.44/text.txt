@@ -1,0 +1,23 @@
+V 0.44
+
+***Cart :race_car: ***
+
+Leveling System starting XP barrier decreased 100 -> 25
+Leveling System barrier progression decreased +10 -> +1
+The mines on level 17 actually kill now
+Made it impossible to cheese level 18
+Fixed level 19 animation
+
+***Type :desktop: ***
+
+type got remade, now its not only about typing! 
+Finish all the tasks (typing included), while not getting killed by the entities and their gimmicks, and you win!
+
+***Backrooms :identification_card: ***
+
+***Other :twisted_rightwards_arrows: ***
+
+changed games description
+
+**Future :duck:**
+Big update with a lot of new features, and possibly remakes, also the big voting winner!!!

@@ -1,0 +1,4 @@
+V 0.26 This is the last update for this month.
+Added level 4 to Cart
+Changed the menu,intro,cart menu UI
+Added jetpack upgrade to the cart game!

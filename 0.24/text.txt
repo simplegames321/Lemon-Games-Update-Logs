@@ -1,0 +1,5 @@
+V 0.24
+Fixed the bug where the music doesnt work
+Fixed the AI but there is still one mini problem of it bugging in the game border
+Worked on the level design to make it bigger and may count on some new features as bateries in the next big update and after a lot of work may open the beta!!!
+And i will post the level to see the progress!

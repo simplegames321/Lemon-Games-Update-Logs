@@ -1,0 +1,14 @@
+V 0.28.2 
+Whats New??? :warning: 
+Nothing new right now
+
+What Changed??? :warning: 
+Coins Positions
+The toxic coins position in level 6
+
+BUG FIXES :warning: :beetle: 
+Reworked the coins and they work now
+Some coins gave double and now its fixed
+
+Future :firefighter: 
+Level 7 and something interesting!

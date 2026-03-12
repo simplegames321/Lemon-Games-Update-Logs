@@ -1,0 +1,44 @@
+V 0.38
+
+**Whats New??? :warning::warning::warning: **
+Discord Rich Presence
+Special Thanks got changed
+New menu
+Made changes to the ui of cart (made it not that sharper)
+New pre-start
+New Intro
+Changed render pipeline to urp! 
+1) NEW POST PROCESING
+2) BETTER SHADOWS
+3) BETTER PERFORMANCE
+
+***Cart :race_car: ***
+fixed level 8 where you can fly thro the skull
+pause menu got an update with in game settings!!
+now when you press back you go to select game but not go directly into the menu
+New hat "bomb"! it explodes and creates a shock wave and pushes everything in its path, even yourself.
+Fps doent matter on jetpack level.
+Level 11 rework
+
+***Type :desktop: ***
+Type UI finally has a time into the main menu!
+Spawn got changed, will probably get rework soon
+
+***Backrooms :identification_card: ***
+no more culling light
+**Level 3 "The Courtyard Of Windows" got added - where you have to press all 5 button in order to restore power and get into elevator.**
+New Shattering glass sound added at the start of level 0 and fixed 2 walls
+New menu for the backrooms! 
+writings on walls!
+
+Some small areas on level 1 were fixed
+level 0 got a performance update to fix some lag when looking at a specific object
+small area in level 0 got fixed
+fixed a bug where you can open the door on level 1 without the key
+level 2 area was fixed
+level 2 lights where remade
+-Bug "012"
+ Level 3 has lightning issues when you try to use the flashlight on fade materials GOT FIXED!! 
+
+**Future :duck:**
+bug fix and optimisation update

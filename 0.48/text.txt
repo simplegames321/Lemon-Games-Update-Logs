@@ -1,0 +1,37 @@
+V 0.48
+
+***Cart :race_car: ***
+INTRODUCING CART LANDS INFINITE MODE!!!! 
+it is a really fun mode where the "score" feature finaly has its use, right now there are 5 tiles, and it is in its beta testing phase, there will be some big updates around it, as upgrades, and new tiles and features
+NEW XP COIN for cart lands infinite exclusive!
+NEW COSMETICS!!! INTRODUCING SPRAYS!!!
+added an TEMPORARY attempt counter, does not count each level and stock them
+level 21 power bug was fixed
+level 21 is easier
+level 21 false hitboxes now have inverted colors, so you know which are real and which are not
+deleted previewing levels :(
+changed a lot of gamelogic so that it can support 2 leveling systems
+level 2 bombs now can be pushed
+made bomb hat look better 
+fixed the bomb hat
+some game powers colors were changed
+***Type :desktop: ***
+next update :)
+***Backrooms :identification_card: ***
+ADDED REPORTING!!!
+ADDED BANNING?!?!
+you cant spam the play button
+added a rules button to the multiplayer
+DELETED THE GRAY SCREEN MULTIPLAYER BUG!!!
+***Other :twisted_rightwards_arrows: ***
+intro was changed a lot
+now there are 12 achievements :o
+new quest type "today infinite"
+added a collect text on achievements
+new anti-aliasing setting
+new HDR setting
+new FOV setting
+new "graphics" button added to pause menu
+occulusion toggle is in graphics section now
+**Future :eyes:**
+mod tools + level reworks + new levels + infinite update?!?!

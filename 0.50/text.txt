@@ -1,0 +1,62 @@
+V 0.50
+
+***Cart :race_car: ***
+NEW LEVEL 22 : "AIRFLOW"
+New feature : "LABORATORY"
+New currency : "SCRAP"
+NEW HATS
+NEW SPRAYS
+NEW COLORS
+New "Wider Control" Power!!
+Shield has been added to UPGRADE SYSTEM IN INFINITE!!
+Linked the leaderboard to discord also :O
+changed how shield looks
+Music shuffle on infinite, 1 new soundtrack
+"Full Control" Nerf for Slow 20 -> 8
+Decreased Pocket Slow price from 4 -> 1
+Level 1,3,4,21 is easier
+
+Fixed level 2 stuck bug
+Fixed level 3 sound bug
+***Type :desktop: ***
+TYPE LEVEL 2 !!!!!!!!!
+changed some animations in level 1
+Level 1 words 40 -> 30
+***Backrooms :identification_card: ***
+NEW FFA BOUNTY GAMEMODE!!!
+NEW LEVEL 10 "SUBLIMITY"
+NEW LEVEL 11 "ELECTRICAL STATION"
+NEW LEVEL 12 "LIGHTS OUT"
+NEW LEVEL 13 "TERROR HOTEL"
+LEVEL 3 REMAKE
+LEVEL 6 EXPANSION
+3 NEW FLASHLIGHTS
+4 NEW FLASHLIGHT COOKIES
+20 NEW EMOTES
+NEW SELECTING SYSTEM
+NEW FRIEND SYSTEM
+Level 7 code lock is random now :O
+fixed the arrow keys bug
+now you can join private rooms if you know their names
+room item updates : players playing, level played, gamemode, started room
+new spectating system, usefull for future
+Level 0 lightning bias changed
+Now you have to hover over player to see their buttons
+You cannot see your own name anymore
+level 6 entity has a name now
+level 5 name animation got improved, with the light changing power
+player name is lightning and fog affected now
+fixed the manilla bug
+fixed the gray bug?!
+***Other :twisted_rightwards_arrows: ***
+TOTAL MENU OVERHAUL, A LOT OF CHANGES TO EVERY SINGLE MENU.
+3 new achievements
+added mic testing in backrooms multiplayer (control panel)
+New Settings : Rendering, Depth Of Field, Motion Blur, Brightness, Interactive Tooltips, Automatic Render Distance, FOV FOR EACH GAME!!
+New reward in menu
+Added a "Are you sure" to quit button
+New vinyl system
+New splash texts
+Fixed the no name bug
+**Future :eyes:**
+Lemon Games : QOL Update &&& CART LANDS : CREATE?!?!?

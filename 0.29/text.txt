@@ -1,0 +1,19 @@
+V 0.29 !!!
+Whats New??? :warning: 
+New Level System where you can unlock levels by bypassing the older 
+Also now to get to DLC's levels you have to beat the level 10 (boss fight!)
+
+What Changed??? :warning: 
+Changed the coin range where you can pick up so now on level 2 you can pick them up ! i though i bugged the coins again lol!
+
+BUG FIXES :warning: :beetle: 
+There are no bug fixes so yay
+
+Known Bugs :lady_beetle: 
+Level 4 jetpack when pressing very fast it isnt smooth
+When having very low fps you can bypass the fast forward and slow time wich makes the levels imposible to beat...
+Axes speed cannot be changed
+
+Future :fire_engine: 
+Level 7 and the previous <#958769915320479824> features!
+New music probably if done!

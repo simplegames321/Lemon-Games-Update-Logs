@@ -1,0 +1,13 @@
+V 0.28
+Whats New??? :warning:
+New Level 6 with the name Toxic (See Photo bellow!)
+New Shop System with skins,trails/effects
+New Coin System
+New Main Menu
+New Pause Menu
+
+BUG FIXES :warning: :beetle: 
+There were too many bug fixes that i forgot all of them.
+
+Future :koala: 
+Maybe will make 0.28.1 if found something to fix or add 0.29 with level 7

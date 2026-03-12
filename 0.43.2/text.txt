@@ -1,0 +1,18 @@
+V 0.43.2
+
+***Cart :race_car: ***
+
+Level 12 got changed
+fixed wrong showcasing in level 15,16,17
+fixed level 10 not giving any xp
+fixed bug with leveling system where you could have -Xp
+fixed bug with level 15 powers..
+
+***Type :desktop: ***
+
+***Backrooms :identification_card: ***
+
+***Other :twisted_rightwards_arrows: ***
+
+**Future :duck:**
+Type remake :)))

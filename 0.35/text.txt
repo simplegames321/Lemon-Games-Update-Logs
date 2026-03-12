@@ -1,0 +1,39 @@
+V 0.35
+Whats New??? :warning: 
+Leveling System!
+Level 10 for the Cart Lands
+Brand new music for level 4 and 5!
+New Curency! Upgrade Token!!!
+New Hat Shop!
+Added a splash text feature to the main menu!
+New Upgrade System (Beta)
+The text of the games now changes when you unlock them
+You unlock DLC levels when you beat the 10 th level.
+New secret Enemy :eyes:
+What Changed??? :warning: 
+$ Coin got remastered
+You can look at the coins and upgrade tokens only in pause menu so that doesnt affect the gameplay
+Changed so the hats fall if you hit and lose the game
+Reworked level 3 decorations!!!
+Level 5 & 7 reworked!!
+No more score on the skin preview (idk why this was a feature but ok)
+Bug Fixes :warning: :beetle: 
+-Bug "001"
+   No more lag in level 2,3,5 cause i remade the bombs so they are low-poly (Cart)
+Known Bugs :lady_beetle: 
+-Bug "002"
+   black lines on the level enemys (boxes)
+-Bug "003"
+   if the game is unpaused and it is speedup it will get back to 1 instead of 0.5 or 1.5 speed (All)
+-Bug "004"
+   if the time is speed up when you loose the animation will be speed up too (Type)
+-Bug "005"
+  if you pause menu, then press space a lot of times you can "super jumps" - (Phobias)
+-Bug "006"
+  in level 8 and 10 if you have the jetpack canvas and you get hit it moves and creates a 3d enviromental canvas (Cart)
+-Bug "007"
+  if you hit "Restart" button you start at 0f time and have to press esc again. (Cart)
+-Bug "008"
+  if you go to far you will loose the effects of postproccessing. (Cart)
+Future :duck:
+Small Update for the menus and games!

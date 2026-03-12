@@ -1,0 +1,14 @@
+V 0.33
+Whats New??? :warning: 
+New DLC Levels UI
+New Chapter II button that gets his existence when you unlock the level 11
+New Shop Scenes Added
+What Changed??? :warning: 
+New unlocking system for games not games levels!
+Bug Fixes :warning: :beetle: 
+
+Known Bugs :lady_beetle: 
+Having low fps can get you to bypass slowing time effect 
+You can get bugged at the start of the level 8
+Future :duck:
+Fix bugs time

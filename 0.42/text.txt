@@ -1,0 +1,32 @@
+V 0.42
+
+**Whats New??? :warning::warning::warning: **
+Background EDITOR!!! now you can change the black hole colors and also position!!!
+Playfab has been imported for future changes..
+***Cart :race_car: ***
+No new levels, only some bits of changes
+***Type :desktop: ***
+Deleted the entire environment to fix the build time, see you in 0.44 for the type remake
+***Backrooms :identification_card: ***
+Level 0 got a holy remake with a lot of new features and secrets
+Level 7 got a big remake
+Dying got remade
+New ambient sounds for level 5 and 6
+New lightning improvements on level 5
+Player Distance Sound Curve has been changed
+Player Sound has been added to level 6,7,8
+New VHS startup sound on every start of the level
+Added new sounds to dying, you now respawn
+You can now scroll to find room
+Added Change Server button to loading screen, in case connection fails
+Debugged some texts 
+Changed Find rooms layout
+Fixed bug with locking
+Fixed the rooms
+Fixed a lot of bugs
+new system for something :eyes:
+***Other :twisted_rightwards_arrows: ***
+You can toggle shadows off now! (0,100,200,300m)
+The black hole from the menu got improved
+**Future :duck:**
+Level 1 remake & 6?

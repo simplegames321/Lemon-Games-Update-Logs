@@ -1,0 +1,23 @@
+V 0.44.1
+
+***Cart :race_car: ***
+
+made level 18 easier
+changed cannon ball effects
+
+***Type :desktop: ***
+
+fixed lightning issues
+
+***Backrooms :identification_card: ***
+
+made the mute/unmute buttons work
+fixed the mute/unmute buttons showing in other games
+
+***Other :twisted_rightwards_arrows: ***
+
+added a new text to splash, and deleted another one
+changed games description
+
+**Future :duck:**
+BIG UPDATE!!

@@ -1,0 +1,27 @@
+V 0.37.1
+
+**Whats New??? :warning::warning::warning: **
+***Cart :race_car: ***
+***Type :desktop: ***
+***Backrooms :identification_card: ***
+Level 2 was reworked ( Added a red zone (it will get remade and added more) and added sounds for the sirens)
+Level 1 got reworked (Added crates which have a key and the key is randomly picked through the 50 crates)
+
+**Small changes :ping_pong:  **
+Fixed so you cant see the ceiling thro the part 3 after the door is open
+**Bug Fixes :warning: :beetle:** 
+...
+**Known Bugs :lady_beetle: **
+-Bug "002"
+   black lines on the level enemys (boxes)
+-Bug "005"
+  if you pause menu, then press space a lot of times you can "super jumps" - (Backrooms)
+-Bug "006"
+  in level 8 and 10 if you have the jetpack canvas and you get hit it moves and creates a 3d enviromental canvas (Cart)
+-Bug "008"
+  if you go to far you will loose the effects of postproccessing. (Cart)
+-Bug "011"
+  LEVEL 2 IS BUGGED AND CANT MOVE MORE THEN 700~ (Cart)
+
+**Future :duck:**
+???

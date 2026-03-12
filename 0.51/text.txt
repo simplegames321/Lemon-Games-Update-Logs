@@ -1,0 +1,55 @@
+V 0.51
+
+***Cart :race_car: ***
+NEW CART LANDS CREATE MODE!!!!!!!!!!!!!! YOU CAN NOW CREATE LEVELS !!!!
+CART LANDS LEVEL 23: "Rotate"
+ADDED KEYBINDING
+2 NEW HATS
+Infinite jetpack booster power does not waste more power, also one upgrades += 1/20 force
+Jetpack doesnt slow u down when u get it anymore
+Remade Force Field And Jetpack
+Janky level 5 moving things + fix to stuck
+Cart Lands level 7 release less time + more ways to die
+Jetpack now shows only if you have power left
+Pocket slow time is a toggle power now
+Fixed Leaderboard Discord Webhook not working
+***Type :desktop: ***
+NEW TYPE LEVEL 0
+ADDED KEYBINDING
+Scrapped the clouds start in type
+type word count 30->20, 50->25
+Caps work in type
+***Backrooms :identification_card: ***
+NEW LEVEL 14 : "OUTCOME" !!!!!! :performing_arts: 
+2 new art pieces have been added to level 13
+Level 7 improvements - shape based for colour-blindness & Sound design
+NEW CAMERA!!! WITH 12 FILTERS!!!
+NEW NOTEBOOK!!!
+BOBBING IN BACKROOMS CAN NOW BE TOGGLED OFF
+ADDED KEYBINDING
+a lot of improvements to AI, and a lot more to the performance
+Resonance now hears you even if you are crouching
+Resonance now hears you MICROPHONE
+you can now talk in menu, report, kick and mute
+no more cookies for backrooms :cooki:
+Level 3 backrooms end has some light
+Fixed a bug that wouldnt allow you to go to next levels
+Fixed respawning issues in level 13
+Fixed level 13 not detecting alive players in part 5
+Fixed level 13 part 2 entity not working
+***Other :twisted_rightwards_arrows: ***
+GAME PERFORMANCE WAS IMPROVED
+GAME SECURITY WAS IMPROVED
+2 NEW ACHIEVEMENTS
+NEW BACKGROUND
+New fps and ping settings (with min/max and auto-color)
+buttons in backrooms menu gray out of at the edge + make sounds
+Slider for Backrooms max players when create room
+no more settings overlapping
+added labels to all the settings
+better descriptions to settings
+added a reset for each part of the settings
+added a cancel for settings
+Changed from unity 2021 to unity 6
+**Future :eyes:**
+BIGGEST QUALITY OF LIFE UPDATE EVER?!?!?!?!?!?!?!

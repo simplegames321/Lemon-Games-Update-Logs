@@ -1,0 +1,62 @@
+V 0.37
+
+**Whats New??? :warning::warning::warning: **
+
+***Cart :race_car: ***
+New level 11 with the name "Forest"
+Hats now have ending abilities (Tophat falls, Airplane Flies)
+Level 7 now has a End Text (idk why this wasnt a thing) dont ask me
+NEW MUSIC FOR LEVEL 6,7,8,9 AND 10 AND 11!!
+made level 7 bigger and easier
+new cart canvas
+
+***Type :desktop: ***
+New look at the laptop after you fail the game
+New look after you win the game
+
+***Backrooms :identification_card: ***
+Backrooms Flashlight moves now with animations
+New animations for first text in backrooms game
+Added ceilings in backrooms
+Added jumpscares to backrooms
+Added a misterious hand that broke some of the lights in its way..
+New dark effect after "the hand" broke the lights
+ADDED LEVEL 0
+ADDED LEVEL 1
+ADDED LEVEL 2
+
+*** Random :boxing_glove:  ***
+New black hole at the start
+
+**What Changed??? :warning: **
+Level 9 had his end text changed
+Score is shown only in pause menu now
+
+**Bug Fixes :warning: :beetle:** 
+-Bug "004"
+   if the time is speed up when you loose the animation will be speed up too (Type)
+-Bug "003"
+   if the game is unpaused and it is speedup it will get back to 1 instead of 0.5 or 1.5 speed (All)
+-Bug "007"
+  if you hit "Restart" button you start at 0f time and have to press esc again. (Cart)
+-Bug "009"
+  you had to go setting everytime just so it can load the sound (All)
+-Bug "010"
+  level 4 pause menu didnt work (Cart)
+-Bug "012"
+  If u raycast into the keycode it will say in the code keycode (backrooms level 1)
+
+**Known Bugs :lady_beetle: **
+-Bug "002"
+   black lines on the level enemys (boxes)
+-Bug "005"
+  if you pause menu, then press space a lot of times you can "super jumps" - (Backrooms)
+-Bug "006"
+  in level 8 and 10 if you have the jetpack canvas and you get hit it moves and creates a 3d enviromental canvas (Cart)
+-Bug "008"
+  if you go to far you will loose the effects of postproccessing. (Cart)
+-Bug "011"
+  LEVEL 2 IS BUGGED AND CANT MOVE MORE THEN 700~ (Cart)
+
+**Future :duck:**
+Level 1 and 2 remake for the 0.37.5 also level 11 remake probably

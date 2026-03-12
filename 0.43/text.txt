@@ -1,0 +1,24 @@
+V 0.43 
+
+Cart :race_car: 
+
+Level 10 drones actually kill now
+Level 5 is easier
+skin preview is now incorporated into menu
+Deleted camera hitbox
+A TON OF CHANGES TO FIX GETTINGS STUCK AND BUG FIXES!
+
+Type :desktop: 
+
+Backrooms :identification_card: 
+
+Level 1 got remaked
+Level 8 is a little bit more challenging
+A TON OF BUG FIXES (20+)
+
+Other :twisted_rightwards_arrows: 
+
+Added some splash texts
+
+Future :duck:
+Type remake

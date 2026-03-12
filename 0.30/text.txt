@@ -1,0 +1,29 @@
+V 0.30
+Whats New??? :warning: 
+New UI for Type
+Added back buttons on every scene UI
+New shop button UI
+**New Skins** (Some of the most important colors + 70% invisibility skin for 10$ (not real money)
+Added pannels for the skins
+**Added an Skin Preview!** You can preview the skin and anything on it on a 360 animation!
+**Added an Restart button for Pause Menu!**
+***Added Level 7 with the name Ocean's Axes!!!!!  The difficulty is :star: :star: tbh i like it!!! i even decorated it!***
+**ADDED LOADING SCREEN!**
+**ADDED SETTINGS!**
+
+What Changed??? :warning: 
+Changed the animation of Intro
+**+Jetpack effects changed (red blast fire and yellow fire added as a start one)**
+Now every level that you didnt go into has "No data" text in it! so no more spoilers from names
+Made Level 4 Easier
+
+Bug Fixes :warning: :beetle: 
+Fixed the level 4 jetpack bug
+Now the Jet-pack thing at the start dissapears in collision so you cannot fly using it anymore
+Worthy opponent. This battle was legendary. Fixed the bug where the colors didnt change in build! FINNALY
+
+Known Bugs :lady_beetle: 
+When having very low fps you can bypass the fast forward and slow time wich makes the levels imposible to beat...
+
+Future :duck:
+Level 8 and something very interesting

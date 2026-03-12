@@ -1,0 +1,42 @@
+V 0.45
+
+Cart race_car 
+NEW LEVEL 20!!!! Final Word
+NEW 6 COLORS!!!
+NEW FEATURE EVENTS!! (01.03.2024-20.03.2024) will have a 2nd aniversary event where you can get a special skin ;))
+NEW FEATURE THE BASEMENT!!, it has one floor with over 600 DIFFERENT LEVELS OF CHESTS YOU CAN OPEN!!
+NEW CURRENCY SCRAP!! it has no use right now but you will see later ;)
+NEW CURRENCY EVENT COINS!!!
+NEW CURRENCY KEYS!! YOU CAN GET THEM BY FINISHING A CARTLANDS LEVEL FOR THE FIRST TIME AND FROM QUESTS!
+NEW FEATURE  INVENTORY SYSTEM!!
+NEW REMADE SHOP!!
+NEW QUEST SYSTEM! to get keys, level up or get coins as objective (for now)
+Made clear what button the force and jetpack power buttons are
+Level 4 expansion
+changed every coin position!1!
+Cleared out every wrong placed UI in cart lands menu
+Changed the UI presents of tokens and money.
+dark market was deleted so that the shop could get reworked
+the end now check if the player hits it
+now if you complete a level you cant die
+level 1 was fixed
+level 17 was changed
+every coin design was changed
+removed the shadow glitching bug
+changed level 8 music
+leveling system should be fixed, please notify me if there is any bugs with going back to level 1.
+level 2 now shuts down all music
+Type desktop 
+the doll AI1 is on 40 seconds now
+Backrooms identification_card 
+fixed a lot of issues
+level 5 now says tickets
+elevator jam is now lowered
+Other twisted_rightwards_arrows 
+fixed the intro lemons raycasting
+deleted special thanks
+intro text changed
+NEW ARCADE SCENE!!! its for events where you can play games to get event coins!!
+created saving points, so if the game crashes, it will save atleast.
+Future duck
+small QOL features

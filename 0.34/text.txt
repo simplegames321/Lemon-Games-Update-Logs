@@ -1,0 +1,12 @@
+V 0.34
+Whats New??? :warning: 
+Bug fix Update
+What Changed??? :warning: 
+no
+Bug Fixes :warning: :beetle: 
+Fixed the bug where you could not get into slow effect and just loose the game...
+Fixed the bug at the start of level 8 (bugged in the animation)
+Known Bugs :lady_beetle: 
+No BUGS?
+Future :duck:
+Big voting winner and posible the ending of Cart game :frowning:

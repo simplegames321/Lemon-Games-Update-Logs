@@ -1,0 +1,10 @@
+V 0.27.1
+Whats New??? :warning: 
+Changed the level 5 decorations
+Added level 5 cutscene!
+
+BUG FIXES :warning: :beetle: 
+There are currently no bugs to fix
+
+FUTURE :dolphin: 
+Will proceed to add level 6 and backrooms update!

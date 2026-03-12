@@ -1,0 +1,6 @@
+V 0.25
+Fixed the bug where the items go trough walls ( most of the games have that bug)
+Fixed the bug where you can see trough walls
+Added Notes #📷lemon-photos 
+Added Loading Texts #📷lemon-photos 
+Worked on the level and delted the crouching part

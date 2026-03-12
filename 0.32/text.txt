@@ -1,0 +1,15 @@
+V 0.32
+Whats New??? :warning: 
+Level 9 with the name "Dream"
+
+What Changed??? :warning: 
+
+Bug Fixes :warning: :beetle: 
+There arent any bug fixes in this update
+
+Known Bugs :lady_beetle: 
+Having low fps can get you to bypass slowing time effect 
+You can get bugged at the start of the level 8
+
+Future :duck: 
+Level 10

@@ -1,0 +1,27 @@
+V 0.36
+Whats New??? :warning: 
+Added Special Thanks Button. You unlock it after beating the Second Game.
+What Changed??? :warning: 
+Made every scene into one and now when you go from somewhere to anywhere its smoother!
+Bug Fixes :warning: :beetle: 
+
+Known Bugs :lady_beetle: 
+-Bug "002"
+   black lines on the level enemys (boxes)
+-Bug "003"
+   if the game is unpaused and it is speedup it will get back to 1 instead of 0.5 or 1.5 speed (All)
+-Bug "004"
+   if the time is speed up when you loose the animation will be speed up too (Type)
+-Bug "005"
+  if you pause menu, then press space a lot of times you can "super jumps" - (Phobias)
+-Bug "006"
+  in level 8 and 10 if you have the jetpack canvas and you get hit it moves and creates a 3d enviromental canvas (Cart)
+-Bug "007"
+  if you hit "Restart" button you start at 0f time and have to press esc again. (Cart)
+-Bug "008"
+  if you go to far you will loose the effects of postproccessing. (Cart)
+Future :duck:
+Backrooms Update Or Music Update
+
+Message from me
+***This update was a little small. I tweaked the canvases so now its all in one. But the next update will be biggest for the Phobias (backrooms)***
